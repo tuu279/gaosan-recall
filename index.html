@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高三回忆录</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      background: #1a1a2e;
+      font-family: "Microsoft YaHei", sans-serif;
+      color: #fff;
+    }
+    #title {
+      font-size: 60px;
+      letter-spacing: 8px;
+    }
+    #entry {
+      font-size: 28px;
+      padding: 20px 50px;
+      border: 2px solid #fff;
+      border-radius: 50px;
+      cursor: pointer;
+      user-select: none;
+      transition: all .3s;
+    }
+    #entry:hover {
+      background: #fff;
+      color: #1a1a2e;
+    }
+    #text {
+      display: none;
+      font-size: 120px;
+      font-weight: bold;
+      letter-spacing: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="title">高三回忆录</h1>
+  <div id="entry">点击进入</div>
+  <div id="text">回忆个蛋</div>
+
+  <script>
+    document.getElementById('entry').addEventListener('click', function () {
+      this.style.display = 'none';
+      document.getElementById('text').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
